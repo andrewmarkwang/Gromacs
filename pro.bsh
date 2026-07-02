@@ -1,0 +1,5 @@
+#!/bin/bash -x
+
+
+cd  /data/CGG/b6f-rice-swiss/b6f-BDE47/2nd
+
